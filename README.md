@@ -41,28 +41,9 @@ I'm a **DevOps & Cloud Engineer** who loves automating infrastructure, shipping 
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Koushick1312&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koushick1312&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Koushick1312&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Koushick1312&theme=react-dark&hide_border=true&area=true&bg_color=0d1117" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Koushick1312&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" />
-</p>
 <p align="center">
   <img src="https://raw.githubusercontent.com/Koushick1312/Koushick1312/main/profile-3d-contrib/profile-night-rainbow.svg" />
 </p>
----
 
 ### 🐍 Contribution Snake
 
