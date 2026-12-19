@@ -59,7 +59,9 @@ I'm a **DevOps & Cloud Engineer** who loves automating infrastructure, shipping 
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Koushick1312&theme=tokyonight&no-frame=true&row=1&column=7&margin-w=10" />
 </p>
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Koushick1312/Koushick1312/main/profile-3d-contrib/profile-night-rainbow.svg" />
+</p>
 ---
 
 ### 🐍 Contribution Snake
