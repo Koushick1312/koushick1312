@@ -1,6 +1,8 @@
 ## Hi there 👋
 
-<h1 align="center">Hi, I'm Koushick 👋</h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Koushick&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=DevOps%20%7C%20Cloud%20%7C%20AI%2FML&descAlignY=55" />
+</p>
 
 <p align="center">
   <b>DevOps & Cloud Engineer</b> · AI/ML · Python Developer<br>
