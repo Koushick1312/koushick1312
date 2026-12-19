@@ -42,13 +42,14 @@
 
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Koushick1312&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
-
----
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Koushick1312/Koushick1312/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Koushick1312/Koushick1312/output/github-snake.svg" />
   <img alt="snake animation" src="https://raw.githubusercontent.com/Koushick1312/Koushick1312/output/github-snake.svg" />
 </picture>
+
+---
+
 
 ### 📫 Let's connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/koushickgvm)
